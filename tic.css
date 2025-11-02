@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    background-color: rgb(1, 51, 57);
+}
+
+h1 {
+    width: 35%;
+    margin-left: 31%;
+    display: grid;
+    place-items: center;
+    padding: 10px;
+    margin-top: 12%;
+    background:linear-gradient(rgba(2, 91, 80, 0.868),rgb(43, 5, 93),rgb(42, 2, 34),rgb(108, 2, 131));
+    color: aliceblue;
+}
+
+
+
+#tic {
+    width: 37vw;
+    height: 37vh;
+    margin-left: 30%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    padding: 10px;
+
+
+
+}
+
+button {
+
+
+    border-radius: 10%;
+    border: none;
+    background-color: lab(25.19% 50.06 -45.47);
+    color: rgb(251, 5, 5);
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+
+
+}
+
+
+button:hover {
+    background:linear-gradient(rgb(3, 83, 141),rgb(1, 48, 99),rgb(67, 104, 185))
+}
+#msg{
+   
+   display:grid ;
+   place-items: center;
+    color: aliceblue;
+    margin: 10px;
+    padding: 10px;
+    font-size: 3rem;
+}
+.hide{
+    display: none;
+}
